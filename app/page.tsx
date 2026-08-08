@@ -10,8 +10,22 @@ export default function Home() {
     <main>
       <Hero />
       <About />
-      <Menu />
-      <Drinks />
+
+      {/* Shared wood background wrapper */}
+      <div className="relative">
+        <div
+          className="absolute inset-0 z-0"
+          style={{
+            backgroundImage: "url('/wood.jpg')",
+            backgroundSize: "cover",
+            backgroundPosition: "center",
+          }}
+        />
+        <div className="absolute inset-0 z-0 bg-black/65" />
+        <Menu />
+        <Drinks />
+      </div>
+
       <Contact />
       <Footer />
     </main>
